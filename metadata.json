@@ -1,0 +1,6 @@
+{
+  "name": "AD FUSION",
+  "description": "AD FUSION creates, tests and manages Meta advertising campaigns using Meta Ads and AI-powered ad creatives tailored to each business.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
